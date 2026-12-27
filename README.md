@@ -1,22 +1,22 @@
 # ROA RPG2 다운로드
 
-**ROA ON v1.85.29**　·　**맵 3.1.04977**
+**ROA ON v1.85.30**　·　**맵 3.1.04979**
 
 **런처 1개와 맵 1개**를 받으세요. 파티원은 모두 같은 맵을 선택해 주세요.
 
 [![ROA ON 런처 받기 · 자동 업데이트 실행기 2.0.0 · ZIP 20 KB](.github/downloads/launcher.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.ON.Updater.2.0.0.zip)
 
-[![일반 맵 받기 · 배경음악 포함 · 3.1.04977 · 88.2 MB](.github/downloads/map.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.04977.scx)
+[![일반 맵 받기 · 배경음악 포함 · 3.1.04979 · 88.3 MB](.github/downloads/map.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.04979.scx)
 
-[![경량 맵 받기 · 배경음악 제외 · 3.1.04977b · 19.8 MB](.github/downloads/map-no-bgm.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.04977b.scx)
+[![경량 맵 받기 · 배경음악 제외 · 3.1.04979b · 19.9 MB](.github/downloads/map-no-bgm.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.04979b.scx)
 
 [이번 업데이트 보기](https://github.com/nakabong/roa-rpg2-update/releases/latest)　·　[공식 네이버 카페](https://cafe.naver.com/roarpg2)
 
-## 처음 설치하는 방법
+시즌 패스는 **내 계정 → 패스**에서 각 단계의 **받기**를 눌러 보상을 수령하세요. 30단계 영구 칭호 **[서약]**은 979부터 적용됩니다.\n\n## 처음 설치하는 방법
 
 1. [실행기 ZIP](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.ON.Updater.2.0.0.zip)을 풀고 `ROA ON_Launcher.exe`를 엽니다.
 2. 처음에는 **설치하고 실행**을 누르세요. 런처와 그래픽 자료를 최대 약 **1.78 GB** 받습니다. 설치 전 **12 GB 이상**의 여유 공간을 권장합니다.
-3. [일반 맵](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.04977.scx) 또는 [BGM 제외 맵](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.04977b.scx) 중 하나를 스타크래프트의 **Maps 폴더**에 저장하세요. 두 맵의 게임 내용은 같습니다.
+3. [일반 맵](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.04979.scx) 또는 [BGM 제외 맵](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.04979b.scx) 중 하나를 스타크래프트의 **Maps 폴더**에 저장하세요. 두 맵의 게임 내용은 같습니다.
 
 다음부터는 같은 실행기를 열면 자동으로 업데이트됩니다. 이미 플레이 중이라면 판을 마치고 활동 로그에서 **저장 완료**를 확인한 뒤 실행해 주세요.
 
