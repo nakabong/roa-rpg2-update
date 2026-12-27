@@ -12,7 +12,9 @@
 
 [이번 업데이트 보기](https://github.com/nakabong/roa-rpg2-update/releases/latest)　·　[공식 네이버 카페](https://cafe.naver.com/roarpg2)
 
-시즌 패스는 **내 계정 → 패스**에서 각 단계의 **받기**를 눌러 보상을 수령하세요. 30단계 영구 칭호 **[서약]**은 979부터 적용됩니다.\n\n## 처음 설치하는 방법
+시즌 패스는 **내 계정 → 패스**에서 각 단계의 **받기**를 눌러 보상을 수령하세요. 30단계 영구 칭호 **[서약]**은 979부터 적용됩니다.
+
+## 처음 설치하는 방법
 
 1. [실행기 ZIP](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.ON.Updater.2.0.0.zip)을 풀고 `ROA ON_Launcher.exe`를 엽니다.
 2. 처음에는 **설치하고 실행**을 누르세요. 런처와 그래픽 자료를 최대 약 **1.78 GB** 받습니다. 설치 전 **12 GB 이상**의 여유 공간을 권장합니다.
