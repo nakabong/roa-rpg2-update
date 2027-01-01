@@ -1,16 +1,16 @@
 # ROA RPG2 다운로드
 
-**ROA ON v1.85.48**　·　**맵 3.1.05060**
+**ROA ON v1.85.49**　·　**맵 3.1.05061**
 
 **런처 1개와 맵 1개**를 받으세요. 파티원은 모두 같은 맵을 선택해 주세요.
 
 [![ROA ON 런처 받기 · 자동 업데이트 실행기 2.0.0 · ZIP 20 KB](.github/downloads/launcher.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.ON.Updater.2.0.0.zip)
 
-[![일반 맵 받기 · 배경음악 포함 · 3.1.05060 · 88.0 MB](.github/downloads/map.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.05060.scx)
+[![일반 맵 받기 · 배경음악 포함 · 3.1.05061 · 88.0 MB](.github/downloads/map.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.05061.scx)
 
-[![경량 맵 받기 · 배경음악 제외 · 3.1.05060b · 19.6 MB](.github/downloads/map-no-bgm.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.05060b.scx)
+[![경량 맵 받기 · 배경음악 제외 · 3.1.05061b · 19.6 MB](.github/downloads/map-no-bgm.png)](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.05061b.scx)
 
-최신 맵 **05060 또는 05060b**로 새 방을 만들어 주세요. 이미 시작한 게임에는 적용되지 않습니다.
+최신 맵 **05061 또는 05061b**로 새 방을 만들어 주세요. 이미 시작한 게임에는 적용되지 않습니다.
 
 [이번 업데이트 보기](https://github.com/nakabong/roa-rpg2-update/releases/latest)　·　[공식 네이버 카페](https://cafe.naver.com/roarpg2)
 
@@ -20,7 +20,7 @@
 
 1. [실행기 ZIP](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.ON.Updater.2.0.0.zip)을 풀고 `ROA ON_Launcher.exe`를 엽니다.
 2. 처음에는 **설치하고 실행**을 누르세요. 런처와 그래픽 자료를 최대 약 **2.18 GB** 받습니다. 설치 전 **12 GB 이상**의 여유 공간을 권장합니다.
-3. [일반 맵](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.05060.scx) 또는 [BGM 제외 맵](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.05060b.scx) 중 하나를 스타크래프트의 **Maps 폴더**에 저장하세요. 두 맵의 게임 내용은 같습니다.
+3. [일반 맵](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.05061.scx) 또는 [BGM 제외 맵](https://github.com/nakabong/roa-rpg2-update/releases/download/v3.1.04/ROA.RPG2.v3.1.05061b.scx) 중 하나를 스타크래프트의 **Maps 폴더**에 저장하세요. 두 맵의 게임 내용은 같습니다.
 
 다음부터는 같은 실행기를 열면 자동으로 업데이트됩니다. 이미 플레이 중이라면 판을 마치고 활동 로그에서 **저장 완료**를 확인한 뒤 실행해 주세요.
 
